@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00c853</color>
+    <color name="colorPrimaryDark">#009624</color>
+    <color name="colorAccent">#7e57c2</color>
+
+    <color name="player1">#F44336</color>
+    <color name="player2">#2196f3</color>
+</resources>

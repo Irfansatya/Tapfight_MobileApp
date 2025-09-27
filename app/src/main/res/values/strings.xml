@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TapFight</string>
+    <string name="start_btn_text">Start</string>
+    <string name="player_1_btn_text">Player 1</string>
+    <string name="player_2_btn_text">Player 2</string>
+    <string name="initial_score_field_text">0</string>
+
+    <string name="game_over_p1_wins">Red wins!</string>
+    <string name="game_over_p2_wins">Blue wins!</string>
+    <string name="game_over_text_draw">Draw</string>
+
+</resources>
